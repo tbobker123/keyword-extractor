@@ -1,0 +1,3 @@
+git+https://github.com/LIAAD/yake
+flask
+flasgger
