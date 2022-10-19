@@ -28,7 +28,7 @@ def default():
     return "Make a POST request with the JSON object to extract the keywords."
     
     
-@app.route('/',methods=['POST'])
+@app.route('/', methods=['POST'])
 
 def index():
    
@@ -60,4 +60,5 @@ def index():
         return jsonify(str(e)), HTTPStatus.BAD_REQUEST
 
 
-application = app
+if __name__ == "__main__":
+    app.run()
