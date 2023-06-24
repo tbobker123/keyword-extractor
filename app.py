@@ -59,3 +59,5 @@ def index():
     except Exception as e:
         return jsonify(str(e)), HTTPStatus.BAD_REQUEST
 
+if __name__ == '__main__':
+   app.run(debug=False, host='0.0.0.0')
